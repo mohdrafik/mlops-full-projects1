@@ -1,0 +1,41 @@
+# =========================
+# 1. Python & Environments
+# =========================
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+
+# =========================
+# 2. Jupyter Notebooks
+# =========================
+.ipynb_checkpoints/
+
+# =========================
+# 3. MLOps Data & Models (Tracked by DVC instead!)
+# =========================
+# Ignore all actual data and models, but KEEP the folders and .dvc files
+/data/raw/*
+!/data/raw/*.dvc
+/data/processed/*
+!/data/processed/*.dvc
+/artifacts/*
+!/artifacts/*.dvc
+docs/
+# =========================
+# 4. Security & Secrets
+# =========================
+.env
+*.pem
+*.key
+
+# =========================
+# 5. OS & Editor Junk
+# =========================
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
