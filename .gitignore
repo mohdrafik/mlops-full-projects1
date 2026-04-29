@@ -23,7 +23,9 @@ env/
 !/data/processed/*.dvc
 /artifacts/*
 !/artifacts/*.dvc
+# docs ignored:
 docs/
+
 # =========================
 # 4. Security & Secrets
 # =========================
