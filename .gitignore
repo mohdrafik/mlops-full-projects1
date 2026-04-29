@@ -24,7 +24,7 @@ env/
 /artifacts/*
 !/artifacts/*.dvc
 # docs ignored:
-docs/
+docs/*
 
 # =========================
 # 4. Security & Secrets
